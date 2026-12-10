@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: UHDM
-  version: "1.95"
+  version: "1.96"
 
 recipe:
   name: uhdm-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/chipsalliance/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 1ffaa509fee04c27ccd0cd7ea3187caed8bcd810a179db2b9206d2cc11c0ca6b
+  sha256: 5db3423d6bfdefdb6316fe668377527b7695cb61f6a32ae50cd64cbfe1afe4ae
   patches:
     - find-python-module.patch
 
@@ -31,6 +31,7 @@ outputs:
         - cmake
         - make
         - pkgconf
+        - python ${{ python_min }}.* *_cpython
         - orderedmultidict
       host:
         - capnproto
@@ -53,6 +54,7 @@ outputs:
         - cmake
         - make
         - pkgconf
+        - python ${{ python_min }}.* *_cpython
         - orderedmultidict
       host:
         - capnproto
