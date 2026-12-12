@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: UHDM
-  version: "1.96"
+  version: "2.0"
 
 recipe:
   name: uhdm-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/chipsalliance/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 5db3423d6bfdefdb6316fe668377527b7695cb61f6a32ae50cd64cbfe1afe4ae
+  sha256: 2636d2ba8c21d093994625e5f07a50184843c8d1fd0b1b59735cb14745c2206d
   patches:
     - find-python-module.patch
 
